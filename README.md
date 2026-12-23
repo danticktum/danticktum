@@ -18,5 +18,5 @@ alt="visitors">
 <p align="center">
   <sub>⠀⠀</sub><br>
  <sub>⠀⠀</sub><br>
-<a href="https://danticktum.atabook.org/">ata</a>　　ᅠᅠ<a href="https://guns.lol/sallybowles">guns.lol</a>ᅠᅠ　　<a href="https://danticktum.straw.page/">strawpage</a>　　ᅠᅠ<a href="https://popiso.carrd.co">carrd</a>
+<p align="center"><a href="https://danticktum.atabook.org/">ata</a>　　<a href="https://guns.lol/sallybowles">guns.lol</a>　　<a href="https://danticktum.straw.page/">strawpage</a>　　<a href="https://popiso.carrd.co">carrd</a>
 <br><br><br>
