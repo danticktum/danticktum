@@ -1,4 +1,4 @@
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀ <p align="center"><img src="https://komarev.com/ghpvc/?username=danticktum&color=000000&style=for-the-badge&label=dreamers"
+<p align="center"><img src="https://komarev.com/ghpvc/?username=danticktum&color=000000&style=for-the-badge&label=susi"
 alt="visitors">
 
 <sub>ᅠᅠ</sub>
@@ -15,21 +15,7 @@ alt="visitors">
 <sub>⠀⠀</sub><br>
 
 </p>
-
 <p align="center">
-<a href="https://danticktum.atabook.org/">ata</a>　　<a href="https://guns.lol/sallybowles">guns.lol</a>　　<a href="https://danticktum.straw.page/">strawpage</a>　　<a href="https://popiso.carrd.co">carrd</a>　　<a href="https://pronouns.cc/@whitakers">prns.cc</a>
+  <sub>⠀⠀</sub><br>
+<a href="https://danticktum.atabook.org/">ata</a>　　ᅠᅠ<a href="https://guns.lol/sallybowles">guns.lol</a>ᅠᅠ　　<a href="https://danticktum.straw.page/">strawpage</a>　　ᅠᅠ<a href="https://popiso.carrd.co">carrd</a>
 <br><br><br>
-
-⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀
-<sub>⠀⠀</sub><br>
-<sub>⠀⠀</sub><br>
-<sub>⠀⠀</sub><br>
-<sub>⠀⠀</sub><br>
-<sub>⠀⠀</sub><br>
-<sub>⠀⠀</sub><br>
-<sub>⠀⠀</sub><br>
-<sub>⠀⠀</sub><br>
